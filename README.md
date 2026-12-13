@@ -1,5 +1,11 @@
 # Duskwater: One Last Cast
 
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/websitedesignidn-dot/fishing-game/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/websitedesignidn-dot/fishing-game/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+
+Built for the [make.fun best-fishing-game bounty](https://make.fun/bounty/best-fishing-game-20261213-1200).
+
 A complete, original fishing game that plays offline in a desktop browser
 from its own static files. Two minutes of dusk on a mountain lake: aim a
 cast, drop the lure to the depth where the fish you want cruise, strike when
